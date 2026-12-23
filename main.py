@@ -14,6 +14,8 @@ ENTRY = (
 
 
 def main() -> None:
+    # The 30-second wrap steam-melts the cheese into the soft bun,
+    # the classic fast-food finish the recipe line ends on.
     output = Path("/output/entry.txt")
     output.parent.mkdir(parents=True, exist_ok=True)
     output.write_text(ENTRY + "\n", encoding="utf-8")
